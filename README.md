@@ -3,7 +3,7 @@ A sophisticated Hangman solver that uses character **n-gram language models (1-g
 
 ---
 
-##🚀 Feature
+###🚀 Feature
 
 -N-gram Language Models: Utilizes 1-gram to 5-gram character frequency   analysis for accurate predictions.
 
